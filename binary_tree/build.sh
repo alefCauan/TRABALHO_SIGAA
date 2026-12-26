@@ -1,5 +1,7 @@
 #!/bin/bash
 
+cd "$(dirname "$0")" || exit 1
+
 # Definindo os caminhos dos arquivos .c
 SRC_COURSE="course/course.c"
 SRC_ENROLLMENT="enrollment/enrollment.c"

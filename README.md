@@ -1,6 +1,12 @@
 # Sistema Acadêmico de Cursos e Disciplinas
 
-Este projeto implementa um sistema acadêmico para gerenciar cursos, disciplinas e informações de alunos em uma universidade. As principais funcionalidades incluem:
+Sistema acadêmico em C para gerenciar cursos, disciplinas e alunos de uma universidade, feito para a disciplina de Estruturas de Dados II.
+
+O mesmo sistema foi implementado duas vezes, para comparar as estruturas:
+- `binary_tree/`: com árvores binárias de busca
+- `avl_tree/`: com árvores AVL (cursos, disciplinas e matrículas; as notas continuam em árvore binária)
+
+A pasta `timers/` mede o tempo de busca de notas em cada versão.
 
 ## Estruturas de Dados Utilizadas
 - **Lista de Alunos**:       ordenada alfabeticamente por nome
@@ -18,12 +24,23 @@ Este projeto implementa um sistema acadêmico para gerenciar cursos, disciplinas
 ## Requisitos Específicos
 - Código do Curso já cadastrado antes de cadastrar Aluno
 - Período da Disciplina válida (entre 1 e quantidade máxima de períodos do curso)
-- Carga Horária múltiplo de 15 (30 a 90 horas)
+- Carga Horária múltiplo de 15 (30 a 90 horas). O menu oferece 30, 60 ou 90
 - Notas somente para disciplinas na árvore de Matrícula
 - Remoção da disciplina da árvore de Matrícula ao cadastrar nota
 
-## Objetivo
-Desenvolver um sistema robusto para gerenciar informações acadêmicas, demonstrando habilidades em manipulação de estruturas de dados complexas em C.
+## Como Executar
+Requer GCC 11 ou mais novo e bash. Cada script compila e executa:
 
-Este projeto atende aos requisitos da avaliação da disciplina de Estruturas de Dados II, implementando as estruturas e operações especificadas.
+```bash
+./binary_tree/build.sh   # versão com árvore binária
+./avl_tree/build.sh      # versão com AVL
 
+./timers/binary.sh       # tempos da versão binária
+./timers/avl.sh          # tempos da versão AVL
+```
+
+## Autores
+Alef Cauan e Gabriel Alves
+
+## Licença
+[MIT](LICENSE)

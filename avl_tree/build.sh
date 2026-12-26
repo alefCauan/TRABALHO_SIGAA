@@ -1,5 +1,7 @@
 #!/bin/bash
 
+cd "$(dirname "$0")" || exit 1
+
 # Definindo os caminhos dos arquivos .c
 SRC_COURSE="course/course.c"
 SRC_ENROLLMENT="enrollment/enrollment.c"
@@ -50,7 +52,8 @@ gcc -g course.o enrollment.o student.o discipline.o sigaa.o error.o -o $OUT
 # Limpar os arquivos .o (opcional)
 rm *.o
 
-gdb ./$OUT
+# gdb ./$OUT
+./$OUT
 
 # valgrind --leak-check=full ./sigaa_program
 # tui enable 
